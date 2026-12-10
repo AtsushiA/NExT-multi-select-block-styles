@@ -77,6 +77,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+          check-latest: true
           cache: npm
       - run: npm ci
       - name: Start wp-env
@@ -101,6 +102,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+          check-latest: true
           cache: npm
       - uses: shivammathur/setup-php@v2
         with:

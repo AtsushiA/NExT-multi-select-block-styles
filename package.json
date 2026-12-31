@@ -1,6 +1,6 @@
 {
   "name": "next-multi-select-block-styles",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "ブロックエディタのスタイル選択を複数選択可能にします。",
   "private": true,
   "scripts": {
